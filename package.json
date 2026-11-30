@@ -1,0 +1,46 @@
+{
+  "name": "90s-theme",
+  "displayName": "90s Theme",
+  "description": "Two original 1990s-inspired VS Code themes: a nostalgic light theme (90s Beige Theme) and a dark theme (90s Classic Macintosh Theme), both featuring vintage desktop aesthetics and balanced syntax highlighting.",
+  "version": "1.0.0",
+  "publisher": "DeepakKN",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "icon": "images/icon.png",
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "dark",
+    "retro",
+    "beige",
+    "workbench",
+    "90s",
+    "macintosh",
+    "old school"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "90s Beige Theme",
+        "uiTheme": "vs",
+        "path": "./themes/90s-beige-theme.json"
+      },
+      {
+        "label": "90s Classic Macintosh Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/90s-macintosh-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "workbench.showThemeInfo",
+        "title": "Workbench Themes: About"
+      }
+    ]
+  }
+}
