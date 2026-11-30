@@ -2,11 +2,11 @@
   <img src="images/icon.png" alt="Beige & Prism Logo" width="128" height="128" />
 </p>
 
-<h1 align="center">Beige &amp; Prism</h1>
+<h1 align="center">Beige &amp; Prism Themes</h1>
 
 <p align="center">
-  <strong>A dual-theme pack for modern developers.</strong><br>
-  Features <strong>90s Beige Theme</strong> (warm vintage light) and <strong>Prism Dark Theme</strong> (vibrant high-contrast dark) to eliminate eye strain day and night.
+  <strong>Two contrast-crafted VS Code themes for modern developers.</strong><br>
+  Features <strong>90s Beige Theme</strong> (warm retro light) and <strong>Prism Dark Theme</strong> (vibrant high-contrast dark) designed to reduce eye strain day and night.
 </p>
 
 <p align="center">

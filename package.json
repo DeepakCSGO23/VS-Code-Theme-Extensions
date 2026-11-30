@@ -1,8 +1,8 @@
 {
   "name": "vivid-and-prism",
-  "displayName": "Beige & Prism",
-  "description": "A dual-theme pack featuring '90s Beige Theme' (warm vintage light) and 'Prism Dark Theme' (vibrant calm dark) to eliminate eye strain day and night.",
-  "version": "1.0.0",
+  "displayName": "Beige & Prism Themes",
+  "description": "Two contrast-crafted VS Code themes: 90s Beige (warm retro light) and Prism Dark (vibrant high-contrast dark) designed to reduce eye strain day and night.",
+  "version": "1.0.2",
   "publisher": "DeepakKN",
   "license": "MIT",
   "engines": {
@@ -18,13 +18,20 @@
   ],
   "keywords": [
     "theme",
-    "light",
-    "dark",
+    "color-theme",
+    "dark theme",
+    "light theme",
     "beige",
-    "90s",
     "retro",
+    "90s",
     "prism",
-    "modern"
+    "vintage",
+    "high contrast",
+    "syntax highlighting",
+    "warm",
+    "eye care",
+    "minimalist",
+    "workbench"
   ],
   "contributes": {
     "themes": [
