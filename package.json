@@ -1,12 +1,16 @@
 {
-  "name": "90s-theme",
-  "displayName": "90s Theme",
-  "description": "Two original 1990s-inspired VS Code themes: a nostalgic light theme (90s Beige Theme) and a dark theme (90s Classic Macintosh Theme), both featuring vintage desktop aesthetics and balanced syntax highlighting.",
+  "name": "vivid-and-prism",
+  "displayName": "Beige & Prism",
+  "description": "A dual-theme pack featuring '90s Beige Theme' (warm vintage light) and 'Prism Dark Theme' (vibrant calm dark) to eliminate eye strain day and night.",
   "version": "1.0.0",
   "publisher": "DeepakKN",
   "license": "MIT",
   "engines": {
     "vscode": "^1.85.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DeepakCSGO23/VS-Code-Theme-Extensions.git"
   },
   "icon": "images/icon.png",
   "categories": [
@@ -16,12 +20,11 @@
     "theme",
     "light",
     "dark",
-    "retro",
     "beige",
-    "workbench",
     "90s",
-    "macintosh",
-    "old school"
+    "retro",
+    "prism",
+    "modern"
   ],
   "contributes": {
     "themes": [
@@ -31,15 +34,9 @@
         "path": "./themes/90s-beige-theme.json"
       },
       {
-        "label": "90s Classic Macintosh Theme",
+        "label": "Prism Dark Theme",
         "uiTheme": "vs-dark",
-        "path": "./themes/90s-macintosh-theme.json"
-      }
-    ],
-    "commands": [
-      {
-        "command": "workbench.showThemeInfo",
-        "title": "Workbench Themes: About"
+        "path": "./themes/prism-dark-theme.json"
       }
     ]
   }

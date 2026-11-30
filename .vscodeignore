@@ -5,3 +5,5 @@
 node_modules/**
 *.vsix
 remap-theme.js
+images/dark.png
+images/light.png
